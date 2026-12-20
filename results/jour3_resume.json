@@ -1,0 +1,79 @@
+{
+  "regles": {
+    "K": 3,
+    "periode_seuils": "pas 1-34",
+    "pas_degrade": "F1 RF < 0.5",
+    "seuil_rf": 0.31
+  },
+  "scores_hors_echantillon": {
+    "n_transactions": 26905,
+    "taux_alertes_scores_appris": 0.1099,
+    "taux_alertes_hors_echantillon": 0.1056
+  },
+  "S4_nombre_de_classes_psi": 9,
+  "pas_degrades": [
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "robustesse_definition_degrade": {
+    "f1_min_35_42": 0.765,
+    "f1_max_43_49": 0.167,
+    "commentaire": "tout seuil de F1 entre ces deux valeurs donne exactement les mêmes pas dégradés"
+  },
+  "ks_rupture": {
+    "rupture_35_42_vs_43_49": {
+      "mediane_variables": 0.033,
+      "n_variables_ks_sup_0.3": 6,
+      "ks_score_rf": 0.0361
+    },
+    "temoin_28_34_vs_35_42": {
+      "mediane_variables": 0.0777,
+      "n_variables_ks_sup_0.3": 11,
+      "ks_score_rf": 0.0424
+    },
+    "temoin_21_27_vs_28_34": {
+      "mediane_variables": 0.043,
+      "n_variables_ks_sup_0.3": 11,
+      "ks_score_rf": 0.1965
+    },
+    "rupture_illicites": {
+      "mediane_variables": 0.3772,
+      "n_variables_ks_sup_0.3": 112,
+      "ks_score_rf": 0.8586
+    },
+    "rupture_licites": {
+      "mediane_variables": 0.0694,
+      "n_variables_ks_sup_0.3": 6,
+      "ks_score_rf": 0.0698
+    },
+    "top10_rupture_illicites": {
+      "v101": 1.0,
+      "v100": 1.0,
+      "v103": 1.0,
+      "v136": 0.949,
+      "v139": 0.941,
+      "v137": 0.931,
+      "v53": 0.846,
+      "v55": 0.828,
+      "v54": 0.801,
+      "v42": 0.8
+    },
+    "top10_rupture_toutes": {
+      "v101": 0.994,
+      "v136": 0.99,
+      "v103": 0.989,
+      "v100": 0.985,
+      "v139": 0.909,
+      "v137": 0.847,
+      "v2": 0.287,
+      "v106": 0.263,
+      "v109": 0.232,
+      "v107": 0.225
+    }
+  }
+}

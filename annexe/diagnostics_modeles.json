@@ -1,0 +1,5 @@
+{
+  "mlp_part_scores_inferieurs_1e-6": 0.746,
+  "mlp_illicites_parmi_50_plus_suspectes": 0,
+  "rf_illicites_parmi_50_plus_suspectes": 50
+}

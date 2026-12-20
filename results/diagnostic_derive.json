@@ -1,0 +1,129 @@
+{
+  "A_part_illicites": {
+    "train_1_30": 0.1098,
+    "val_31_34": 0.17,
+    "test_35_42": 0.0916,
+    "test_43_49": 0.0253
+  },
+  "B_validation_adversariale": {
+    "B1_etiquetees_methode_origine_non_groupee": {
+      "auc": 0.9911,
+      "auc_illicites_seuls": 0.9682,
+      "n": 43575
+    },
+    "B2_etiquetees_groupee_par_pas": {
+      "auc": 1.0,
+      "auc_illicites_seuls": 1.0,
+      "n": 43575
+    },
+    "B3_etiquetees_groupee_sans_horloges": {
+      "auc": 0.9929,
+      "auc_illicites_seuls": 0.9957,
+      "n": 43575
+    },
+    "B4_toutes_transactions_groupee_sans_labels": {
+      "auc": 1.0,
+      "auc_illicites_seuls": 1.0,
+      "n": 190791
+    }
+  },
+  "C_ks": {
+    "n_variables_ks_sup_0.3_illicites": 30,
+    "n_variables_ks_sup_0.3_licites": 21,
+    "ks_median_illicites": 0.1045,
+    "ks_median_licites": 0.1394,
+    "n_variables_ou_illicites_derivent_plus_que_licites": 63,
+    "top10_illicites": {
+      "v101": 1.0,
+      "v100": 1.0,
+      "v103": 1.0,
+      "v136": 0.977,
+      "v139": 0.965,
+      "v137": 0.959,
+      "v2": 0.801,
+      "v109": 0.668,
+      "v107": 0.655,
+      "v106": 0.571
+    },
+    "horloges_parmi_top10_illicites": [
+      "v101",
+      "v100",
+      "v103",
+      "v136",
+      "v139",
+      "v137"
+    ]
+  },
+  "D_pas_masques_moins_de_20_illicites": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    10,
+    12,
+    45,
+    46
+  ],
+  "D_distance_moyenne_au_profil_du_train": {
+    "illicites": {
+      "train_1_30": 2.536,
+      "val_31_34": 4.581,
+      "test_35_42": 6.15,
+      "test_43_49": 8.252
+    },
+    "licites": {
+      "train_1_30": 3.163,
+      "val_31_34": 6.697,
+      "test_35_42": 8.054,
+      "test_43_49": 9.518
+    }
+  },
+  "E_valeurs_extremes_deux_scalers": {
+    "reference_scaler_etiquetees": {
+      "seuil_alarme_moy_plus_3_ecarts_types_pas_1_30": 0.2533,
+      "pas_test_en_alarme": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        45,
+        46,
+        47
+      ],
+      "moyenne_35_42": 0.3368,
+      "moyenne_43_49": 0.3099,
+      "spearman_avec_f1_rf_pas_35_49": 0.032
+    },
+    "variante_scaler_toutes_transactions": {
+      "seuil_alarme_moy_plus_3_ecarts_types_pas_1_30": 0.2716,
+      "pas_test_en_alarme": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        45,
+        46,
+        47
+      ],
+      "moyenne_35_42": 0.3725,
+      "moyenne_43_49": 0.334,
+      "spearman_avec_f1_rf_pas_35_49": 0.114
+    },
+    "spearman_entre_les_deux_versions_pas_1_49": 0.772,
+    "spearman_entre_les_deux_versions_pas_35_49": 0.964,
+    "pas_test_meme_decision_d_alarme": 15,
+    "variable_responsable_max_abs_z_train": {
+      "reference": "v15",
+      "variante": "v36"
+    }
+  }
+}

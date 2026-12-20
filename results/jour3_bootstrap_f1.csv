@@ -1,0 +1,5 @@
+modele,periode,n_illicites,f1,ic95_transactions_bas,ic95_transactions_haut,ic95_blocs_de_pas_bas,ic95_blocs_de_pas_haut
+Random Forest,35-42,914,0.888,0.8717,0.9027,0.8324,0.9324
+Random Forest,43-49,169,0.0238,0.0,0.0534,0.0079,0.0465
+Régression logistique,35-42,914,0.446,0.4252,0.4684,0.3091,0.5643
+Régression logistique,43-49,169,0.0783,0.0617,0.0971,0.0339,0.1898

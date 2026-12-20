@@ -1,0 +1,12 @@
+signal,libelle,sens,seuil_bas,seuil_haut,alarmes_dans_1_34,vraies_alertes,fausses_alertes,chutes_ratees,pas_en_alarme,alarme_au_pas_43,premiere_alarme_test,delai_premiere_vraie_alerte_vs_43,seuil_bas_k2,seuil_haut_k2,alarmes_dans_1_34_k2,vraies_alertes_k2,fausses_alertes_k2,chutes_ratees_k2
+S1_extremes_reference,Valeurs extrêmes (scaler de référence),haut,,0.2603914607333383,0,4,7,3,36 37 38 39 40 41 42 43 45 46 47,True,36.0,0.0,,0.21670803264575494,2,4,7,3
+S1_extremes_variante,Valeurs extrêmes (scaler sur toutes les transactions),haut,,0.2844625232783079,0,4,7,3,36 37 38 39 40 41 42 43 45 46 47,True,36.0,0.0,,0.2382681527737739,1,5,7,2
+S2_taux_alertes,Taux d'alertes du RF,deux,-0.04989290767299377,0.25997817711448795,0,0,0,7,,False,,,0.001752273124919837,0.20833299631657431,0,0,0,7
+S2_variante_inconnues,"Taux d'alertes, inconnues seules",deux,-0.04238858370944722,0.2418758286513521,0,0,0,7,,False,,,0.004988818350686,0.19449842659121885,0,0,0,7
+S2_variante_etiquetees_notebook,"Taux d'alertes, étiquetées seules (notebook ; utilise les labels)",deux,-0.17915250710447428,0.43924103585673613,0,0,0,7,,False,,,-0.07608691661093922,0.3361754453632011,1,0,0,7
+S3_score_moyen,Score moyen du RF,deux,-0.03305498643914795,0.28371791776305716,0,0,0,7,,False,,,0.019740497594552903,0.2309224337293563,0,0,0,7
+S4_psi_scores,PSI des scores,haut,,1.4282277310486102,1,0,0,7,,False,,,,1.0756307671031538,3,2,0,5
+S5_ks_scores,KS des scores,haut,,0.5225259811194047,0,0,0,7,,False,,,,0.42065159843905087,0,0,0,7
+S6_auc_adversariale,AUC adversariale (sans horloges),haut,,1.0170637947100583,0,0,0,7,,False,,,,0.9941996725861676,2,4,8,3
+S6_variante_avec_horloges,AUC adversariale (avec horloges),haut,,1.0000057346553135,0,0,0,7,,False,,,,1.0000027108598233,0,0,0,7
+S7_rupture_pas_a_pas,Rupture d'un pas à l'autre (KS médian t contre t-1),haut,,0.15497406052657986,0,0,0,7,,False,,,,0.13020781873702847,1,0,0,7

@@ -1,0 +1,13 @@
+politique,retard,periode,f1_archive,f1_v2,auc_archive,auc_v2,identique
+fixe,0,35-42,0.914,0.914,0.98,0.98,True
+fixe,0,43-49,0.29,0.29,0.957,0.957,True
+fixe,2,35-42,0.89,0.89,0.976,0.976,True
+fixe,2,43-49,0.032,0.032,0.885,0.885,True
+fixe,4,35-42,0.887,0.887,0.964,0.964,True
+fixe,4,43-49,0.042,0.042,0.841,0.841,True
+recal_origine,0,35-42,0.895,0.895,,,True
+recal_origine,0,43-49,0.221,0.221,,,True
+recal_origine,2,35-42,0.874,0.874,,,True
+recal_origine,2,43-49,0.179,0.179,,,True
+recal_origine,4,35-42,0.881,0.881,,,True
+recal_origine,4,43-49,0.079,0.079,,,True

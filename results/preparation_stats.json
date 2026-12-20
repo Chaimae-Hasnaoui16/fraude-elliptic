@@ -1,0 +1,123 @@
+{
+  "qualite": {
+    "n_transactions": 203769,
+    "n_aretes_brutes": 234355,
+    "valeurs_manquantes": 0,
+    "valeurs_infinies": 0,
+    "txId_en_double": 0,
+    "lignes_de_variables_identiques": 34,
+    "aretes_vers_txId_absent": 0,
+    "boucles": 0,
+    "aretes_en_double": 0,
+    "classes": {
+      "inconnu": 157205,
+      "licite": 42019,
+      "illicite": 4545
+    }
+  },
+  "anti_fuite_graphe": {
+    "aretes_entre_deux_parties": 0,
+    "aretes_entre_deux_pas": 0,
+    "n_aretes_apres_nettoyage": 234355
+  },
+  "tableau_parties": [
+    {
+      "partie": "train",
+      "pas": "1-30",
+      "transactions": 123287,
+      "aretes": 142784,
+      "licites": 23951,
+      "illicites": 2954,
+      "inconnus": 96382,
+      "etiquetees": 26905,
+      "pct_illicite_parmi_etiquetees": 10.98,
+      "pct_inconnus": 78.2
+    },
+    {
+      "partie": "val",
+      "pas": "31-34",
+      "transactions": 12978,
+      "aretes": 14059,
+      "licites": 2481,
+      "illicites": 508,
+      "inconnus": 9989,
+      "etiquetees": 2989,
+      "pct_illicite_parmi_etiquetees": 17.0,
+      "pct_inconnus": 77.0
+    },
+    {
+      "partie": "test",
+      "pas": "35-49",
+      "transactions": 67504,
+      "aretes": 77512,
+      "licites": 15587,
+      "illicites": 1083,
+      "inconnus": 50834,
+      "etiquetees": 16670,
+      "pct_illicite_parmi_etiquetees": 6.5,
+      "pct_inconnus": 75.3
+    },
+    {
+      "partie": "test_35_42",
+      "pas": "35-42",
+      "transactions": 37820,
+      "aretes": 43853,
+      "licites": 9069,
+      "illicites": 914,
+      "inconnus": 27837,
+      "etiquetees": 9983,
+      "pct_illicite_parmi_etiquetees": 9.16,
+      "pct_inconnus": 73.6
+    },
+    {
+      "partie": "test_43_49",
+      "pas": "43-49",
+      "transactions": 29684,
+      "aretes": 33659,
+      "licites": 6518,
+      "illicites": 169,
+      "inconnus": 22997,
+      "etiquetees": 6687,
+      "pct_illicite_parmi_etiquetees": 2.53,
+      "pct_inconnus": 77.5
+    }
+  ],
+  "doublons": {
+    "n_groupes": 15,
+    "n_lignes": 49,
+    "groupes_sur_plusieurs_parties": 0
+  },
+  "variables": {
+    "n": 165,
+    "constantes_sur_train": [],
+    "horloges_corr_train": {
+      "v101": 0.989,
+      "v103": 0.984,
+      "v100": 0.946,
+      "v136": 0.847,
+      "v139": 0.792,
+      "v137": 0.588
+    }
+  },
+  "controle_standardisation": {
+    "train": {
+      "moyenne_des_moyennes": -0.05811425523365231,
+      "ecart_type_median": 0.7252784794797764,
+      "max_abs": 12576.947779689935,
+      "part_lignes_avec_abs_z_sup_5": 0.12519568162093328
+    },
+    "val": {
+      "moyenne_des_moyennes": 0.03863203934751755,
+      "ecart_type_median": 0.6432700681858001,
+      "max_abs": 232.26329393710526,
+      "part_lignes_avec_abs_z_sup_5": 0.16651255971644321
+    },
+    "test": {
+      "moyenne_des_moyennes": 0.14054176033450877,
+      "ecart_type_median": 0.7707121067683235,
+      "max_abs": 5741.641604890727,
+      "part_lignes_avec_abs_z_sup_5": 0.32538812514813936
+    }
+  },
+  "scale_pos_weight_train": 8.107989167230873
+}

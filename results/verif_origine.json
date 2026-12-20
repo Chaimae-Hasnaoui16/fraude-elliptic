@@ -1,0 +1,47 @@
+{
+  "effectifs": {
+    "Train": {
+      "notebook": [
+        26905,
+        2954
+      ],
+      "v2": [
+        26905,
+        2954
+      ],
+      "identique": true
+    },
+    "Valid": {
+      "notebook": [
+        2989,
+        508
+      ],
+      "v2": [
+        2989,
+        508
+      ],
+      "identique": true
+    },
+    "Test": {
+      "notebook": [
+        16670,
+        1083
+      ],
+      "v2": [
+        16670,
+        1083
+      ],
+      "identique": true
+    }
+  },
+  "valeurs_extremes_par_pas": {
+    "n_pas_compares": 49,
+    "ecart_max_apres_arrondi_3_decimales": 0.0,
+    "identique": true
+  },
+  "seuil_alarme": {
+    "notebook": 0.253,
+    "v2": 0.253,
+    "identique": true
+  }
+}

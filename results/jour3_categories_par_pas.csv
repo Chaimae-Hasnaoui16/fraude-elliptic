@@ -1,0 +1,12 @@
+signal,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49
+S1_extremes_reference,calme,fausse,fausse,fausse,fausse,fausse,fausse,fausse,vraie,ratee,vraie,vraie,vraie,ratee,ratee
+S1_extremes_variante,calme,fausse,fausse,fausse,fausse,fausse,fausse,fausse,vraie,ratee,vraie,vraie,vraie,ratee,ratee
+S2_taux_alertes,calme,calme,calme,calme,calme,calme,calme,calme,ratee,ratee,ratee,ratee,ratee,ratee,ratee
+S2_variante_inconnues,calme,calme,calme,calme,calme,calme,calme,calme,ratee,ratee,ratee,ratee,ratee,ratee,ratee
+S2_variante_etiquetees_notebook,calme,calme,calme,calme,calme,calme,calme,calme,ratee,ratee,ratee,ratee,ratee,ratee,ratee
+S3_score_moyen,calme,calme,calme,calme,calme,calme,calme,calme,ratee,ratee,ratee,ratee,ratee,ratee,ratee
+S4_psi_scores,calme,calme,calme,calme,calme,calme,calme,calme,ratee,ratee,ratee,ratee,ratee,ratee,ratee
+S5_ks_scores,calme,calme,calme,calme,calme,calme,calme,calme,ratee,ratee,ratee,ratee,ratee,ratee,ratee
+S6_auc_adversariale,calme,calme,calme,calme,calme,calme,calme,calme,ratee,ratee,ratee,ratee,ratee,ratee,ratee
+S6_variante_avec_horloges,calme,calme,calme,calme,calme,calme,calme,calme,ratee,ratee,ratee,ratee,ratee,ratee,ratee
+S7_rupture_pas_a_pas,calme,calme,calme,calme,calme,calme,calme,calme,ratee,ratee,ratee,ratee,ratee,ratee,ratee

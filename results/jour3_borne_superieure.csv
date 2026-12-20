@@ -1,0 +1,12 @@
+signal,libelle,sens_le_plus_favorable,auc_degrades_vs_normaux_test,valeur_pas_43,n_pas_1_42_au_moins_aussi_extremes
+S1_extremes_reference,Valeurs extrêmes (scaler de référence),plus haut,0.411,0.4033,1
+S1_extremes_variante,Valeurs extrêmes (scaler sur toutes les transactions),plus haut,0.375,0.4359,3
+S2_taux_alertes,Taux d'alertes du RF,plus bas,0.786,0.0547,7
+S2_variante_inconnues,"Taux d'alertes, inconnues seules",plus bas,0.696,0.0739,9
+S2_variante_etiquetees_notebook,"Taux d'alertes, étiquetées seules (notebook ; utilise les labels)",plus bas,1.0,0.0029,1
+S3_score_moyen,Score moyen du RF,plus bas,0.786,0.1196,16
+S4_psi_scores,PSI des scores,plus haut,0.661,1.1968,2
+S5_ks_scores,KS des scores,plus haut,0.661,0.398,3
+S6_auc_adversariale,AUC adversariale (sans horloges),plus haut,0.161,0.9958,9
+S6_variante_avec_horloges,AUC adversariale (avec horloges),plus haut,0.402,1.0,10
+S7_rupture_pas_a_pas,Rupture d'un pas à l'autre (KS médian t contre t-1),plus haut,0.411,0.066,26

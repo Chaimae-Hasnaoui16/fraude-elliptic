@@ -1,0 +1,23 @@
+# Environnement et caches
+.venv/
+__pycache__/
+*.pyc
+~$*
+
+# Donnees Elliptic : trop lourdes pour GitHub, a telecharger (voir README)
+data/
+
+# Fichiers de travail, non necessaires pour comprendre ou relancer le projet
+docs/explications_*.md
+archive/elliptic_fraud_origine/
+archive/fraudes.docx
+archive/projet_fraude_origine/figures/
+results/*log*.txt
+presentation/questions_jury.md
+presentation/presentation_finale.pptx
+presentation/presentation_v2.pptx
+
+# Interface locale et son calcul de projection 3D
+app/
+src/06_projection_3d.py
+results/projection_3d*

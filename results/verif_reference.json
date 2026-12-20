@@ -1,0 +1,28 @@
+{
+  "transactions_archive": 16670,
+  "transactions_v2": 16670,
+  "transactions_communes": 16670,
+  "rf_scores_identiques_exactement": 16670,
+  "rf_ecart_absolu_max": 0.0,
+  "rf_seuil_archive": 0.31,
+  "rf_seuil_v2": 0.31,
+  "logreg_notebook": {
+    "seuil": 0.9627,
+    "precision": 0.207,
+    "rappel": 0.732,
+    "f1": 0.322,
+    "auc": 0.853
+  },
+  "logreg_v2": {
+    "seuil": 0.9625,
+    "precision": 0.206,
+    "rappel": 0.731,
+    "f1": 0.322,
+    "auc": 0.854
+  },
+  "logreg_identique": false,
+  "logreg_ecart_max": 0.0010000000000000009,
+  "logreg_dans_la_tolerance_0.002": true,
+  "logreg_explication": "Résultat sensible au nombre de threads (lbfgs) : sur 1 thread, seuil 0,9677, F1 0,326, AUC 0,853. Le Random Forest n'est pas concerné.",
+  "rf_identique": true
+}
